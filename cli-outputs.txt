@@ -1,0 +1,967 @@
+PS C:\Users\praga\cloud-engineering> aws sts get-caller-identity --no-cli-pager
+{
+    "UserId": "033216807267",
+    "Account": "033216807267",
+    "Arn": "arn:aws:iam::033216807267:root"
+}                                    aws ec2 describe-regions --output table
+>> C:\Users\praga\cloud-engineering> 
+-------------------------------------------------------
+|                   DescribeRegions                   |
++-----------------------------------------------------+
+||                      Regions                      ||
+|+---------------+-----------------------------------+|
+||  Endpoint     |  ec2.ap-south-1.amazonaws.com     ||
+||  OptInStatus  |  opt-in-not-required              ||
+||  RegionName   |  ap-south-1                       ||
+|+---------------+-----------------------------------+|
+|||                    Geography                    |||
+||+----------------------+--------------------------+||
+|||  Name                |  India                   |||
+||+----------------------+--------------------------+||
+||                      Regions                      ||
+|+---------------+-----------------------------------+|
+||  Endpoint     |  ec2.eu-north-1.amazonaws.com     ||
+||  OptInStatus  |  opt-in-not-required              ||
+||  RegionName   |  eu-north-1                       ||
+|+---------------+-----------------------------------+|
+|||                    Geography                    |||
+||+---------------------+---------------------------+||
+|||  Name               |  Sweden                   |||
+||+---------------------+---------------------------+||
+||                      Regions                      ||
+|+---------------+-----------------------------------+|
+||  Endpoint     |  ec2.eu-west-3.amazonaws.com      ||
+||  OptInStatus  |  opt-in-not-required              ||
+||  RegionName   |  eu-west-3                        ||
+|+---------------+-----------------------------------+|
+|||                    Geography                    |||
+||+---------------------+---------------------------+||
+|||  Name               |  France                   |||
+||+---------------------+---------------------------+||
+||                      Regions                      ||
+|+---------------+-----------------------------------+|
+||  Endpoint     |  ec2.eu-west-2.amazonaws.com      ||
+||  OptInStatus  |  opt-in-not-required              ||
+||  RegionName   |  eu-west-2                        ||
+|+---------------+-----------------------------------+|
+|||                    Geography                    |||
+||+--------------+----------------------------------+||
+|||  Name        |  United Kingdom                  |||
+||+--------------+----------------------------------+||
+||                      Regions                      ||
+|+---------------+-----------------------------------+|
+||  Endpoint     |  ec2.eu-west-1.amazonaws.com      ||
+||  OptInStatus  |  opt-in-not-required              ||
+||  RegionName   |  eu-west-1                        ||
+|+---------------+-----------------------------------+|
+|||                    Geography                    |||
+||+-------------------+-----------------------------+||
+|||  Name             |  Ireland                    |||
+||+-------------------+-----------------------------+||
+||                      Regions                      ||
+|+--------------+------------------------------------+|
+||  Endpoint    |  ec2.ap-northeast-3.amazonaws.com  ||
+||  OptInStatus |  opt-in-not-required               ||
+||  RegionName  |  ap-northeast-3                    ||
+|+--------------+------------------------------------+|
+|||                    Geography                    |||
+||+----------------------+--------------------------+||
+|||  Name                |  Japan                   |||
+||+----------------------+--------------------------+||
+||                      Regions                      ||
+|+--------------+------------------------------------+|
+||  Endpoint    |  ec2.ap-northeast-2.amazonaws.com  ||
+||  OptInStatus |  opt-in-not-required               ||
+||  RegionName  |  ap-northeast-2                    ||
+|+--------------+------------------------------------+|
+|||                    Geography                    |||
+||+----------------+--------------------------------+||
+|||  Name          |  South Korea                   |||
+||+----------------+--------------------------------+||
+||                      Regions                      ||
+|+--------------+------------------------------------+|
+||  Endpoint    |  ec2.ap-northeast-1.amazonaws.com  ||
+||  OptInStatus |  opt-in-not-required               ||
+||  RegionName  |  ap-northeast-1                    ||
+|+--------------+------------------------------------+|
+|||                    Geography                    |||
+||+----------------------+--------------------------+||
+|||  Name                |  Japan                   |||
+||+----------------------+--------------------------+||
+||                      Regions                      ||
+|+--------------+------------------------------------+|
+||  Endpoint    |  ec2.ca-central-1.amazonaws.com    ||
+||  OptInStatus |  opt-in-not-required               ||
+||  RegionName  |  ca-central-1                      ||
+|+--------------+------------------------------------+|
+|||                    Geography                    |||
+||+---------------------+---------------------------+||
+|||  Name               |  Canada                   |||
+||+---------------------+---------------------------+||
+||                      Regions                      ||
+|+---------------+-----------------------------------+|
+||  Endpoint     |  ec2.sa-east-1.amazonaws.com      ||
+||  OptInStatus  |  opt-in-not-required              ||
+||  RegionName   |  sa-east-1                        ||
+|+---------------+-----------------------------------+|
+|||                    Geography                    |||
+||+---------------------+---------------------------+||
+|||  Name               |  Brazil                   |||
+||+---------------------+---------------------------+||
+||                      Regions                      ||
+|+--------------+------------------------------------+|
+||  Endpoint    |  ec2.ap-southeast-1.amazonaws.com  ||
+||  OptInStatus |  opt-in-not-required               ||
+||  RegionName  |  ap-southeast-1                    ||
+|+--------------+------------------------------------+|
+|||                    Geography                    |||
+||+-----------------+-------------------------------+||
+|||  Name           |  Singapore                    |||
+||+-----------------+-------------------------------+||
+||                      Regions                      ||
+|+--------------+------------------------------------+|
+||  Endpoint    |  ec2.ap-southeast-2.amazonaws.com  ||
+||  OptInStatus |  opt-in-not-required               ||
+||  RegionName  |  ap-southeast-2                    ||
+|+--------------+------------------------------------+|
+|||                    Geography                    |||
+||+-----------------+-------------------------------+||
+|||  Name           |  Australia                    |||
+||+-----------------+-------------------------------+||
+||                      Regions                      ||
+|+--------------+------------------------------------+|
+||  Endpoint    |  ec2.eu-central-1.amazonaws.com    ||
+||  OptInStatus |  opt-in-not-required               ||
+||  RegionName  |  eu-central-1                      ||
+|+--------------+------------------------------------+|
+|||                    Geography                    |||
+||+-------------------+-----------------------------+||
+|||  Name             |  Germany                    |||
+||+-------------------+-----------------------------+||
+||                      Regions                      ||
+|+---------------+-----------------------------------+|
+||  Endpoint     |  ec2.us-east-1.amazonaws.com      ||
+||  OptInStatus  |  opt-in-not-required              ||
+||  RegionName   |  us-east-1                        ||
+|+---------------+-----------------------------------+|
+|||                    Geography                    |||
+||+---------+---------------------------------------+||
+|||  Name   |  United States of America             |||
+||+---------+---------------------------------------+||
+||                      Regions                      ||
+|+---------------+-----------------------------------+|
+||  Endpoint     |  ec2.us-east-2.amazonaws.com      ||
+||  OptInStatus  |  opt-in-not-required              ||
+||  RegionName   |  us-east-2                        ||
+|+---------------+-----------------------------------+|
+|||                    Geography                    |||
+||+---------+---------------------------------------+||
+|||  Name   |  United States of America             |||
+||+---------+---------------------------------------+||
+||                      Regions                      ||
+|+---------------+-----------------------------------+|
+||  Endpoint     |  ec2.us-west-1.amazonaws.com      ||
+||  OptInStatus  |  opt-in-not-required              ||
+||  RegionName   |  us-west-1                        ||
+|+---------------+-----------------------------------+|
+|||                    Geography                    |||
+||+---------+---------------------------------------+||
+|||  Name   |  United States of America             |||
+||+---------+---------------------------------------+||
+||                      Regions                      ||
+|+---------------+-----------------------------------+|
+||  Endpoint     |  ec2.us-west-2.amazonaws.com      ||
+||  OptInStatus  |  opt-in-not-required              ||
+||  RegionName   |  us-west-2                        ||
+|+---------------+-----------------------------------+|
+|||                    Geography                    |||
+||+---------+---------------------------------------+||
+|||  Name   |  United States of America             |||
+||+---------+---------------------------------------+||
+PS C:\Users\praga\cloud-engineering> aws configure get region
+>> 
+eu-west-3
+PS C:\Users\praga\cloud-engineering> aws s3 ls
+PS C:\Users\praga\cloud-engineering> aws ec2 describe-instance-types --query "InstanceTypes[?contains(InstanceType, 't2')]" --output table --no-cli-pager
+-------------------------------------------------------------
+|                   DescribeInstanceTypes                   |
++----------------------------------------+------------------+
+|  AutoRecoverySupported                 |  True            |
+|  BareMetal                             |  False           |
+|  BurstablePerformanceSupported         |  True            |
+|  CurrentGeneration                     |  True            |
+|  DedicatedHostsSupported               |  False           |
+|  FreeTierEligible                      |  False           |
+|  HibernationSupported                  |  True            |
+|  Hypervisor                            |  xen             |
+|  InstanceStorageSupported              |  False           |
+|  InstanceType                          |  t2.2xlarge      |
+|  NitroEnclavesSupport                  |  unsupported     |
+|  NitroTpmSupport                       |  unsupported     |
+|  PhcSupport                            |  unsupported     |
+|  RebootMigrationSupport                |  supported       |
+|  SupportedInRegion                     |  True            |
++----------------------------------------+------------------+
+||                         EbsInfo                         ||
+|+-----------------------------------+---------------------+|
+||  AttachmentLimitType              |  shared             ||
+||  EbsOptimizedSupport              |  unsupported        ||
+||  EncryptionSupport                |  supported          ||
+||  MaximumEbsAttachments            |  40                 ||
+||  NvmeSupport                      |  unsupported        ||
+|+-----------------------------------+---------------------+|
+||                       MemoryInfo                        ||
+|+---------------------------------+-----------------------+|
+||  SizeInMiB                      |  32768                ||
+|+---------------------------------+-----------------------+|
+||                       NetworkInfo                       ||
+|+--------------------------------------+------------------+|
+||  DefaultNetworkCardIndex             |  0               ||
+||  EfaSupported                        |  False           ||
+||  EnaSrdSupported                     |  False           ||
+||  EnaSupport                          |  unsupported     ||
+||  EncryptionInTransitSupported        |  False           ||
+||  FlexibleEnaQueuesSupport            |  unsupported     ||
+||  Ipv4AddressesPerInterface           |  15              ||
+||  Ipv6AddressesPerInterface           |  15              ||
+||  Ipv6Supported                       |  True            ||
+||  MaximumNetworkCards                 |  1               ||
+||  MaximumNetworkInterfaces            |  3               ||
+||  NetworkPerformance                  |  Moderate        ||
+||  SecondaryNetworkSupported           |  False           ||
+|+--------------------------------------+------------------+|
+|||            ConnectionTrackingConfiguration            |||
+||+-----------------------------------------+-------------+||
+|||  DefaultTcpEstablishedTimeout           |  432000     |||
+|||  DefaultUdpStreamTimeout                |  180        |||
+|||  DefaultUdpTimeout                      |  30         |||
+||+-----------------------------------------+-------------+||
+|||                     NetworkCards                      |||
+||+-----------------------------------------+-------------+||
+|||  BaselineBandwidthInGbps                |  1.0        |||
+|||  DefaultEnaQueueCountPerInterface       |  1          |||
+|||  MaximumNetworkInterfaces               |  3          |||
+|||  NetworkCardIndex                       |  0          |||
+|||  NetworkPerformance                     |  Moderate   |||
+|||  PeakBandwidthInGbps                    |  1.024      |||
+||+-----------------------------------------+-------------+||
+||                   PlacementGroupInfo                    ||
+|+---------------------------------------------------------+|
+|||                  SupportedStrategies                  |||
+||+-------------------------------------------------------+||
+|||  partition                                            |||
+|||  spread                                               |||
+||+-------------------------------------------------------+||
+||                      ProcessorInfo                      ||
+|+-------------------------------------------+-------------+|
+||  Manufacturer                             |  Intel      ||
+||  SustainedClockSpeedInGhz                 |  2.3        ||
+|+-------------------------------------------+-------------+|
+|||                SupportedArchitectures                 |||
+||+-------------------------------------------------------+||
+|||  x86_64                                               |||
+||+-------------------------------------------------------+||
+||                   SupportedBootModes                    ||
+|+---------------------------------------------------------+|
+||  legacy-bios                                            ||
+|+---------------------------------------------------------+|
+||                SupportedRootDeviceTypes                 ||
+|+---------------------------------------------------------+|
+||  ebs                                                    ||
+|+---------------------------------------------------------+|
+||                  SupportedUsageClasses                  ||
+|+---------------------------------------------------------+|
+||  on-demand                                              ||
+||  spot                                                   ||
+|+---------------------------------------------------------+|
+||              SupportedVirtualizationTypes               ||
+|+---------------------------------------------------------+|
+||  hvm                                                    ||
+|+---------------------------------------------------------+|
+||                        VCpuInfo                         ||
+|+-----------------------------------------------+---------+|
+||  DefaultCores                                 |  8      ||
+||  DefaultThreadsPerCore                        |  1      ||
+||  DefaultVCpus                                 |  8      ||
+|+-----------------------------------------------+---------+|
+|                   DescribeInstanceTypes                   |
++----------------------------------------+------------------+
+|  AutoRecoverySupported                 |  True            |
+|  BareMetal                             |  False           |
+|  BurstablePerformanceSupported         |  True            |
+|  CurrentGeneration                     |  True            |
+|  DedicatedHostsSupported               |  False           |
+|  FreeTierEligible                      |  False           |
+|  HibernationSupported                  |  True            |
+|  Hypervisor                            |  xen             |
+|  InstanceStorageSupported              |  False           |
+|  InstanceType                          |  t2.micro        |
+|  NitroEnclavesSupport                  |  unsupported     |
+|  NitroTpmSupport                       |  unsupported     |
+|  PhcSupport                            |  unsupported     |
+|  RebootMigrationSupport                |  supported       |
+|  SupportedInRegion                     |  True            |
++----------------------------------------+------------------+
+||                         EbsInfo                         ||
+|+-----------------------------------+---------------------+|
+||  AttachmentLimitType              |  shared             ||
+||  EbsOptimizedSupport              |  unsupported        ||
+||  EncryptionSupport                |  supported          ||
+||  MaximumEbsAttachments            |  40                 ||
+||  NvmeSupport                      |  unsupported        ||
+|+-----------------------------------+---------------------+|
+||                       MemoryInfo                        ||
+|+-----------------------------------+---------------------+|
+||  SizeInMiB                        |  1024               ||
+|+-----------------------------------+---------------------+|
+||                       NetworkInfo                       ||
+|+-----------------------------------+---------------------+|
+||  DefaultNetworkCardIndex          |  0                  ||
+||  EfaSupported                     |  False              ||
+||  EnaSrdSupported                  |  False              ||
+||  EnaSupport                       |  unsupported        ||
+||  EncryptionInTransitSupported     |  False              ||
+||  FlexibleEnaQueuesSupport         |  unsupported        ||
+||  Ipv4AddressesPerInterface        |  2                  ||
+||  Ipv6AddressesPerInterface        |  2                  ||
+||  Ipv6Supported                    |  True               ||
+||  MaximumNetworkCards              |  1                  ||
+||  MaximumNetworkInterfaces         |  2                  ||
+||  NetworkPerformance               |  Low to Moderate    ||
+||  SecondaryNetworkSupported        |  False              ||
+|+-----------------------------------+---------------------+|
+|||            ConnectionTrackingConfiguration            |||
+||+-----------------------------------------+-------------+||
+|||  DefaultTcpEstablishedTimeout           |  432000     |||
+|||  DefaultUdpStreamTimeout                |  180        |||
+|||  DefaultUdpTimeout                      |  30         |||
+||+-----------------------------------------+-------------+||
+|||                     NetworkCards                      |||
+||+-----------------------------------+-------------------+||
+|||  BaselineBandwidthInGbps          |  0.064            |||
+|||  DefaultEnaQueueCountPerInterface |  1                |||
+|||  MaximumNetworkInterfaces         |  2                |||
+|||  NetworkCardIndex                 |  0                |||
+|||  NetworkPerformance               |  Low to Moderate  |||
+|||  PeakBandwidthInGbps              |  1.024            |||
+||+-----------------------------------+-------------------+||
+||                   PlacementGroupInfo                    ||
+|+---------------------------------------------------------+|
+|||                  SupportedStrategies                  |||
+||+-------------------------------------------------------+||
+|||  partition                                            |||
+|||  spread                                               |||
+||+-------------------------------------------------------+||
+||                      ProcessorInfo                      ||
+|+-------------------------------------------+-------------+|
+||  Manufacturer                             |  Intel      ||
+||  SustainedClockSpeedInGhz                 |  2.5        ||
+|+-------------------------------------------+-------------+|
+|||                SupportedArchitectures                 |||
+||+-------------------------------------------------------+||
+|||  i386                                                 |||
+|||  x86_64                                               |||
+||+-------------------------------------------------------+||
+||                   SupportedBootModes                    ||
+|+---------------------------------------------------------+|
+||  legacy-bios                                            ||
+|+---------------------------------------------------------+|
+||                SupportedRootDeviceTypes                 ||
+|+---------------------------------------------------------+|
+||  ebs                                                    ||
+|+---------------------------------------------------------+|
+||                  SupportedUsageClasses                  ||
+|+---------------------------------------------------------+|
+||  on-demand                                              ||
+||  spot                                                   ||
+|+---------------------------------------------------------+|
+||              SupportedVirtualizationTypes               ||
+|+---------------------------------------------------------+|
+||  hvm                                                    ||
+|+---------------------------------------------------------+|
+||                        VCpuInfo                         ||
+|+-----------------------------------------------+---------+|
+||  DefaultCores                                 |  1      ||
+||  DefaultThreadsPerCore                        |  1      ||
+||  DefaultVCpus                                 |  1      ||
+|+-----------------------------------------------+---------+|
+|                   DescribeInstanceTypes                   |
++----------------------------------------+------------------+
+|  AutoRecoverySupported                 |  True            |
+|  BareMetal                             |  False           |
+|  BurstablePerformanceSupported         |  True            |
+|  CurrentGeneration                     |  True            |
+|  DedicatedHostsSupported               |  False           |
+|  FreeTierEligible                      |  False           |
+|  HibernationSupported                  |  True            |
+|  Hypervisor                            |  xen             |
+|  InstanceStorageSupported              |  False           |
+|  InstanceType                          |  t2.large        |
+|  NitroEnclavesSupport                  |  unsupported     |
+|  NitroTpmSupport                       |  unsupported     |
+|  PhcSupport                            |  unsupported     |
+|  RebootMigrationSupport                |  supported       |
+|  SupportedInRegion                     |  True            |
++----------------------------------------+------------------+
+||                         EbsInfo                         ||
+|+-----------------------------------+---------------------+|
+||  AttachmentLimitType              |  shared             ||
+||  EbsOptimizedSupport              |  unsupported        ||
+||  EncryptionSupport                |  supported          ||
+||  MaximumEbsAttachments            |  40                 ||
+||  NvmeSupport                      |  unsupported        ||
+|+-----------------------------------+---------------------+|
+||                       MemoryInfo                        ||
+|+-----------------------------------+---------------------+|
+||  SizeInMiB                        |  8192               ||
+|+-----------------------------------+---------------------+|
+||                       NetworkInfo                       ||
+|+-----------------------------------+---------------------+|
+||  DefaultNetworkCardIndex          |  0                  ||
+||  EfaSupported                     |  False              ||
+||  EnaSrdSupported                  |  False              ||
+||  EnaSupport                       |  unsupported        ||
+||  EncryptionInTransitSupported     |  False              ||
+||  FlexibleEnaQueuesSupport         |  unsupported        ||
+||  Ipv4AddressesPerInterface        |  12                 ||
+||  Ipv6AddressesPerInterface        |  12                 ||
+||  Ipv6Supported                    |  True               ||
+||  MaximumNetworkCards              |  1                  ||
+||  MaximumNetworkInterfaces         |  3                  ||
+||  NetworkPerformance               |  Low to Moderate    ||
+||  SecondaryNetworkSupported        |  False              ||
+|+-----------------------------------+---------------------+|
+|||            ConnectionTrackingConfiguration            |||
+||+-----------------------------------------+-------------+||
+|||  DefaultTcpEstablishedTimeout           |  432000     |||
+|||  DefaultUdpStreamTimeout                |  180        |||
+|||  DefaultUdpTimeout                      |  30         |||
+||+-----------------------------------------+-------------+||
+|||                     NetworkCards                      |||
+||+-----------------------------------+-------------------+||
+|||  BaselineBandwidthInGbps          |  0.512            |||
+|||  DefaultEnaQueueCountPerInterface |  1                |||
+|||  MaximumNetworkInterfaces         |  3                |||
+|||  NetworkCardIndex                 |  0                |||
+|||  NetworkPerformance               |  Low to Moderate  |||
+|||  PeakBandwidthInGbps              |  1.024            |||
+||+-----------------------------------+-------------------+||
+||                   PlacementGroupInfo                    ||
+|+---------------------------------------------------------+|
+|||                  SupportedStrategies                  |||
+||+-------------------------------------------------------+||
+|||  partition                                            |||
+|||  spread                                               |||
+||+-------------------------------------------------------+||
+||                      ProcessorInfo                      ||
+|+-------------------------------------------+-------------+|
+||  Manufacturer                             |  Intel      ||
+||  SustainedClockSpeedInGhz                 |  2.3        ||
+|+-------------------------------------------+-------------+|
+|||                SupportedArchitectures                 |||
+||+-------------------------------------------------------+||
+|||  x86_64                                               |||
+||+-------------------------------------------------------+||
+||                   SupportedBootModes                    ||
+|+---------------------------------------------------------+|
+||  legacy-bios                                            ||
+|+---------------------------------------------------------+|
+||                SupportedRootDeviceTypes                 ||
+|+---------------------------------------------------------+|
+||  ebs                                                    ||
+|+---------------------------------------------------------+|
+||                  SupportedUsageClasses                  ||
+|+---------------------------------------------------------+|
+||  on-demand                                              ||
+||  spot                                                   ||
+|+---------------------------------------------------------+|
+||              SupportedVirtualizationTypes               ||
+|+---------------------------------------------------------+|
+||  hvm                                                    ||
+|+---------------------------------------------------------+|
+||                        VCpuInfo                         ||
+|+-----------------------------------------------+---------+|
+||  DefaultCores                                 |  2      ||
+||  DefaultThreadsPerCore                        |  1      ||
+||  DefaultVCpus                                 |  2      ||
+|+-----------------------------------------------+---------+|
+|                   DescribeInstanceTypes                   |
++----------------------------------------+------------------+
+|  AutoRecoverySupported                 |  True            |
+|  BareMetal                             |  False           |
+|  BurstablePerformanceSupported         |  True            |
+|  CurrentGeneration                     |  True            |
+|  DedicatedHostsSupported               |  False           |
+|  FreeTierEligible                      |  False           |
+|  HibernationSupported                  |  True            |
+|  Hypervisor                            |  xen             |
+|  InstanceStorageSupported              |  False           |
+|  InstanceType                          |  t2.medium       |
+|  NitroEnclavesSupport                  |  unsupported     |
+|  NitroTpmSupport                       |  unsupported     |
+|  PhcSupport                            |  unsupported     |
+|  RebootMigrationSupport                |  supported       |
+|  SupportedInRegion                     |  True            |
++----------------------------------------+------------------+
+||                         EbsInfo                         ||
+|+-----------------------------------+---------------------+|
+||  AttachmentLimitType              |  shared             ||
+||  EbsOptimizedSupport              |  unsupported        ||
+||  EncryptionSupport                |  supported          ||
+||  MaximumEbsAttachments            |  40                 ||
+||  NvmeSupport                      |  unsupported        ||
+|+-----------------------------------+---------------------+|
+||                       MemoryInfo                        ||
+|+-----------------------------------+---------------------+|
+||  SizeInMiB                        |  4096               ||
+|+-----------------------------------+---------------------+|
+||                       NetworkInfo                       ||
+|+-----------------------------------+---------------------+|
+||  DefaultNetworkCardIndex          |  0                  ||
+||  EfaSupported                     |  False              ||
+||  EnaSrdSupported                  |  False              ||
+||  EnaSupport                       |  unsupported        ||
+||  EncryptionInTransitSupported     |  False              ||
+||  FlexibleEnaQueuesSupport         |  unsupported        ||
+||  Ipv4AddressesPerInterface        |  6                  ||
+||  Ipv6AddressesPerInterface        |  6                  ||
+||  Ipv6Supported                    |  True               ||
+||  MaximumNetworkCards              |  1                  ||
+||  MaximumNetworkInterfaces         |  3                  ||
+||  NetworkPerformance               |  Low to Moderate    ||
+||  SecondaryNetworkSupported        |  False              ||
+|+-----------------------------------+---------------------+|
+|||            ConnectionTrackingConfiguration            |||
+||+-----------------------------------------+-------------+||
+|||  DefaultTcpEstablishedTimeout           |  432000     |||
+|||  DefaultUdpStreamTimeout                |  180        |||
+|||  DefaultUdpTimeout                      |  30         |||
+||+-----------------------------------------+-------------+||
+|||                     NetworkCards                      |||
+||+-----------------------------------+-------------------+||
+|||  BaselineBandwidthInGbps          |  0.256            |||
+|||  DefaultEnaQueueCountPerInterface |  1                |||
+|||  MaximumNetworkInterfaces         |  3                |||
+|||  NetworkCardIndex                 |  0                |||
+|||  NetworkPerformance               |  Low to Moderate  |||
+|||  PeakBandwidthInGbps              |  1.024            |||
+||+-----------------------------------+-------------------+||
+||                   PlacementGroupInfo                    ||
+|+---------------------------------------------------------+|
+|||                  SupportedStrategies                  |||
+||+-------------------------------------------------------+||
+|||  partition                                            |||
+|||  spread                                               |||
+||+-------------------------------------------------------+||
+||                      ProcessorInfo                      ||
+|+-------------------------------------------+-------------+|
+||  Manufacturer                             |  Intel      ||
+||  SustainedClockSpeedInGhz                 |  2.3        ||
+|+-------------------------------------------+-------------+|
+|||                SupportedArchitectures                 |||
+||+-------------------------------------------------------+||
+|||  i386                                                 |||
+|||  x86_64                                               |||
+||+-------------------------------------------------------+||
+||                   SupportedBootModes                    ||
+|+---------------------------------------------------------+|
+||  legacy-bios                                            ||
+|+---------------------------------------------------------+|
+||                SupportedRootDeviceTypes                 ||
+|+---------------------------------------------------------+|
+||  ebs                                                    ||
+|+---------------------------------------------------------+|
+||                  SupportedUsageClasses                  ||
+|+---------------------------------------------------------+|
+||  on-demand                                              ||
+||  spot                                                   ||
+|+---------------------------------------------------------+|
+||              SupportedVirtualizationTypes               ||
+|+---------------------------------------------------------+|
+||  hvm                                                    ||
+|+---------------------------------------------------------+|
+||                        VCpuInfo                         ||
+|+-----------------------------------------------+---------+|
+||  DefaultCores                                 |  2      ||
+||  DefaultThreadsPerCore                        |  1      ||
+||  DefaultVCpus                                 |  2      ||
+|+-----------------------------------------------+---------+|
+|                   DescribeInstanceTypes                   |
++----------------------------------------+------------------+
+|  AutoRecoverySupported                 |  True            |
+|  BareMetal                             |  False           |
+|  BurstablePerformanceSupported         |  True            |
+|  CurrentGeneration                     |  True            |
+|  DedicatedHostsSupported               |  False           |
+|  FreeTierEligible                      |  False           |
+|  HibernationSupported                  |  True            |
+|  Hypervisor                            |  xen             |
+|  InstanceStorageSupported              |  False           |
+|  InstanceType                          |  t2.xlarge       |
+|  NitroEnclavesSupport                  |  unsupported     |
+|  NitroTpmSupport                       |  unsupported     |
+|  PhcSupport                            |  unsupported     |
+|  RebootMigrationSupport                |  supported       |
+|  SupportedInRegion                     |  True            |
++----------------------------------------+------------------+
+||                         EbsInfo                         ||
+|+-----------------------------------+---------------------+|
+||  AttachmentLimitType              |  shared             ||
+||  EbsOptimizedSupport              |  unsupported        ||
+||  EncryptionSupport                |  supported          ||
+||  MaximumEbsAttachments            |  40                 ||
+||  NvmeSupport                      |  unsupported        ||
+|+-----------------------------------+---------------------+|
+||                       MemoryInfo                        ||
+|+---------------------------------+-----------------------+|
+||  SizeInMiB                      |  16384                ||
+|+---------------------------------+-----------------------+|
+||                       NetworkInfo                       ||
+|+--------------------------------------+------------------+|
+||  DefaultNetworkCardIndex             |  0               ||
+||  EfaSupported                        |  False           ||
+||  EnaSrdSupported                     |  False           ||
+||  EnaSupport                          |  unsupported     ||
+||  EncryptionInTransitSupported        |  False           ||
+||  FlexibleEnaQueuesSupport            |  unsupported     ||
+||  Ipv4AddressesPerInterface           |  15              ||
+||  Ipv6AddressesPerInterface           |  15              ||
+||  Ipv6Supported                       |  True            ||
+||  MaximumNetworkCards                 |  1               ||
+||  MaximumNetworkInterfaces            |  3               ||
+||  NetworkPerformance                  |  Moderate        ||
+||  SecondaryNetworkSupported           |  False           ||
+|+--------------------------------------+------------------+|
+|||            ConnectionTrackingConfiguration            |||
+||+-----------------------------------------+-------------+||
+|||  DefaultTcpEstablishedTimeout           |  432000     |||
+|||  DefaultUdpStreamTimeout                |  180        |||
+|||  DefaultUdpTimeout                      |  30         |||
+||+-----------------------------------------+-------------+||
+|||                     NetworkCards                      |||
+||+-----------------------------------------+-------------+||
+|||  BaselineBandwidthInGbps                |  0.75       |||
+|||  DefaultEnaQueueCountPerInterface       |  1          |||
+|||  MaximumNetworkInterfaces               |  3          |||
+|||  NetworkCardIndex                       |  0          |||
+|||  NetworkPerformance                     |  Moderate   |||
+|||  PeakBandwidthInGbps                    |  1.024      |||
+||+-----------------------------------------+-------------+||
+||                   PlacementGroupInfo                    ||
+|+---------------------------------------------------------+|
+|||                  SupportedStrategies                  |||
+||+-------------------------------------------------------+||
+|||  partition                                            |||
+|||  spread                                               |||
+||+-------------------------------------------------------+||
+||                      ProcessorInfo                      ||
+|+-------------------------------------------+-------------+|
+||  Manufacturer                             |  Intel      ||
+||  SustainedClockSpeedInGhz                 |  2.3        ||
+|+-------------------------------------------+-------------+|
+|||                SupportedArchitectures                 |||
+||+-------------------------------------------------------+||
+|||  x86_64                                               |||
+||+-------------------------------------------------------+||
+||                   SupportedBootModes                    ||
+|+---------------------------------------------------------+|
+||  legacy-bios                                            ||
+|+---------------------------------------------------------+|
+||                SupportedRootDeviceTypes                 ||
+|+---------------------------------------------------------+|
+||  ebs                                                    ||
+|+---------------------------------------------------------+|
+||                  SupportedUsageClasses                  ||
+|+---------------------------------------------------------+|
+||  on-demand                                              ||
+||  spot                                                   ||
+|+---------------------------------------------------------+|
+||              SupportedVirtualizationTypes               ||
+|+---------------------------------------------------------+|
+||  hvm                                                    ||
+|+---------------------------------------------------------+|
+||                        VCpuInfo                         ||
+|+-----------------------------------------------+---------+|
+||  DefaultCores                                 |  4      ||
+||  DefaultThreadsPerCore                        |  1      ||
+||  DefaultVCpus                                 |  4      ||
+|+-----------------------------------------------+---------+|
+|                   DescribeInstanceTypes                   |
++----------------------------------------+------------------+
+|  AutoRecoverySupported                 |  True            |
+|  BareMetal                             |  False           |
+|  BurstablePerformanceSupported         |  True            |
+|  CurrentGeneration                     |  True            |
+|  DedicatedHostsSupported               |  False           |
+|  FreeTierEligible                      |  False           |
+|  HibernationSupported                  |  True            |
+|  Hypervisor                            |  xen             |
+|  InstanceStorageSupported              |  False           |
+|  InstanceType                          |  t2.small        |
+|  NitroEnclavesSupport                  |  unsupported     |
+|  NitroTpmSupport                       |  unsupported     |
+|  PhcSupport                            |  unsupported     |
+|  RebootMigrationSupport                |  supported       |
+|  SupportedInRegion                     |  True            |
++----------------------------------------+------------------+
+||                         EbsInfo                         ||
+|+-----------------------------------+---------------------+|
+||  AttachmentLimitType              |  shared             ||
+||  EbsOptimizedSupport              |  unsupported        ||
+||  EncryptionSupport                |  supported          ||
+||  MaximumEbsAttachments            |  40                 ||
+||  NvmeSupport                      |  unsupported        ||
+|+-----------------------------------+---------------------+|
+||                       MemoryInfo                        ||
+|+-----------------------------------+---------------------+|
+||  SizeInMiB                        |  2048               ||
+|+-----------------------------------+---------------------+|
+||                       NetworkInfo                       ||
+|+-----------------------------------+---------------------+|
+||  DefaultNetworkCardIndex          |  0                  ||
+||  EfaSupported                     |  False              ||
+||  EnaSrdSupported                  |  False              ||
+||  EnaSupport                       |  unsupported        ||
+||  EncryptionInTransitSupported     |  False              ||
+||  FlexibleEnaQueuesSupport         |  unsupported        ||
+||  Ipv4AddressesPerInterface        |  4                  ||
+||  Ipv6AddressesPerInterface        |  4                  ||
+||  Ipv6Supported                    |  True               ||
+||  MaximumNetworkCards              |  1                  ||
+||  MaximumNetworkInterfaces         |  3                  ||
+||  NetworkPerformance               |  Low to Moderate    ||
+||  SecondaryNetworkSupported        |  False              ||
+|+-----------------------------------+---------------------+|
+|||            ConnectionTrackingConfiguration            |||
+||+-----------------------------------------+-------------+||
+|||  DefaultTcpEstablishedTimeout           |  432000     |||
+|||  DefaultUdpStreamTimeout                |  180        |||
+|||  DefaultUdpTimeout                      |  30         |||
+||+-----------------------------------------+-------------+||
+|||                     NetworkCards                      |||
+||+-----------------------------------+-------------------+||
+|||  BaselineBandwidthInGbps          |  0.128            |||
+|||  DefaultEnaQueueCountPerInterface |  1                |||
+|||  MaximumNetworkInterfaces         |  3                |||
+|||  NetworkCardIndex                 |  0                |||
+|||  NetworkPerformance               |  Low to Moderate  |||
+|||  PeakBandwidthInGbps              |  1.024            |||
+||+-----------------------------------+-------------------+||
+||                   PlacementGroupInfo                    ||
+|+---------------------------------------------------------+|
+|||                  SupportedStrategies                  |||
+||+-------------------------------------------------------+||
+|||  partition                                            |||
+|||  spread                                               |||
+||+-------------------------------------------------------+||
+||                      ProcessorInfo                      ||
+|+-------------------------------------------+-------------+|
+||  Manufacturer                             |  Intel      ||
+||  SustainedClockSpeedInGhz                 |  2.5        ||
+|+-------------------------------------------+-------------+|
+|||                SupportedArchitectures                 |||
+||+-------------------------------------------------------+||
+|||  i386                                                 |||
+|||  x86_64                                               |||
+||+-------------------------------------------------------+||
+||                   SupportedBootModes                    ||
+|+---------------------------------------------------------+|
+||  legacy-bios                                            ||
+|+---------------------------------------------------------+|
+||                SupportedRootDeviceTypes                 ||
+|+---------------------------------------------------------+|
+||  ebs                                                    ||
+|+---------------------------------------------------------+|
+||                  SupportedUsageClasses                  ||
+|+---------------------------------------------------------+|
+||  on-demand                                              ||
+||  spot                                                   ||
+|+---------------------------------------------------------+|
+||              SupportedVirtualizationTypes               ||
+|+---------------------------------------------------------+|
+||  hvm                                                    ||
+|+---------------------------------------------------------+|
+||                        VCpuInfo                         ||
+|+-----------------------------------------------+---------+|
+||  DefaultCores                                 |  1      ||
+||  DefaultThreadsPerCore                        |  1      ||
+||  DefaultVCpus                                 |  1      ||
+|+-----------------------------------------------+---------+|
+|                   DescribeInstanceTypes                   |
++----------------------------------------+------------------+
+|  AutoRecoverySupported                 |  True            |
+|  BareMetal                             |  False           |
+|  BurstablePerformanceSupported         |  True            |
+|  CurrentGeneration                     |  True            |
+|  DedicatedHostsSupported               |  False           |
+|  FreeTierEligible                      |  False           |
+|  HibernationSupported                  |  True            |
+|  Hypervisor                            |  xen             |
+|  InstanceStorageSupported              |  False           |
+|  InstanceType                          |  t2.nano         |
+|  NitroEnclavesSupport                  |  unsupported     |
+|  NitroTpmSupport                       |  unsupported     |
+|  PhcSupport                            |  unsupported     |
+|  RebootMigrationSupport                |  supported       |
+|  SupportedInRegion                     |  True            |
++----------------------------------------+------------------+
+||                         EbsInfo                         ||
+|+-----------------------------------+---------------------+|
+||  AttachmentLimitType              |  shared             ||
+||  EbsOptimizedSupport              |  unsupported        ||
+||  EncryptionSupport                |  supported          ||
+||  MaximumEbsAttachments            |  40                 ||
+||  NvmeSupport                      |  unsupported        ||
+|+-----------------------------------+---------------------+|
+||                       MemoryInfo                        ||
+|+------------------------------------+--------------------+|
+||  SizeInMiB                         |  512               ||
+|+------------------------------------+--------------------+|
+||                       NetworkInfo                       ||
+|+-----------------------------------+---------------------+|
+||  DefaultNetworkCardIndex          |  0                  ||
+||  EfaSupported                     |  False              ||
+||  EnaSrdSupported                  |  False              ||
+||  EnaSupport                       |  unsupported        ||
+||  EncryptionInTransitSupported     |  False              ||
+||  FlexibleEnaQueuesSupport         |  unsupported        ||
+||  Ipv4AddressesPerInterface        |  2                  ||
+||  Ipv6AddressesPerInterface        |  2                  ||
+||  Ipv6Supported                    |  True               ||
+||  MaximumNetworkCards              |  1                  ||
+||  MaximumNetworkInterfaces         |  2                  ||
+||  NetworkPerformance               |  Low to Moderate    ||
+||  SecondaryNetworkSupported        |  False              ||
+|+-----------------------------------+---------------------+|
+|||            ConnectionTrackingConfiguration            |||
+||+-----------------------------------------+-------------+||
+|||  DefaultTcpEstablishedTimeout           |  432000     |||
+|||  DefaultUdpStreamTimeout                |  180        |||
+|||  DefaultUdpTimeout                      |  30         |||
+||+-----------------------------------------+-------------+||
+|||                     NetworkCards                      |||
+||+-----------------------------------+-------------------+||
+|||  BaselineBandwidthInGbps          |  0.032            |||
+|||  DefaultEnaQueueCountPerInterface |  1                |||
+|||  MaximumNetworkInterfaces         |  2                |||
+|||  NetworkCardIndex                 |  0                |||
+|||  NetworkPerformance               |  Low to Moderate  |||
+|||  PeakBandwidthInGbps              |  0.512            |||
+||+-----------------------------------+-------------------+||
+||                   PlacementGroupInfo                    ||
+|+---------------------------------------------------------+|
+|||                  SupportedStrategies                  |||
+||+-------------------------------------------------------+||
+|||  partition                                            |||
+|||  spread                                               |||
+||+-------------------------------------------------------+||
+||                      ProcessorInfo                      ||
+|+-------------------------------------------+-------------+|
+||  Manufacturer                             |  Intel      ||
+||  SustainedClockSpeedInGhz                 |  2.4        ||
+|+-------------------------------------------+-------------+|
+|||                SupportedArchitectures                 |||
+||+-------------------------------------------------------+||
+|||  i386                                                 |||
+|||  x86_64                                               |||
+||+-------------------------------------------------------+||
+||                   SupportedBootModes                    ||
+|+---------------------------------------------------------+|
+||  legacy-bios                                            ||
+|+---------------------------------------------------------+|
+||                SupportedRootDeviceTypes                 ||
+|+---------------------------------------------------------+|
+||  ebs                                                    ||
+|+---------------------------------------------------------+|
+||                  SupportedUsageClasses                  ||
+|+---------------------------------------------------------+|
+||  on-demand                                              ||
+|+---------------------------------------------------------+|
+||              SupportedVirtualizationTypes               ||
+|+---------------------------------------------------------+|
+||  hvm                                                    ||
+|+---------------------------------------------------------+|
+||                        VCpuInfo                         ||
+|+-----------------------------------------------+---------+|
+||  DefaultCores                                 |  1      ||
+||  DefaultThreadsPerCore                        |  1      ||
+||  DefaultVCpus                                 |  1      ||
+|+-----------------------------------------------+---------+|
+PS C:\Users\praga\cloud-engineering> aws iam get-account-summary --no-cli-pager
+{
+    "SummaryMap": {
+        "GroupPolicySizeQuota": 5120,
+        "InstanceProfilesQuota": 1000,
+        "Policies": 0,
+        "GroupsPerUserQuota": 10,
+        "InstanceProfiles": 0,
+        "AttachedPoliciesPerUserQuota": 10,
+        "Users": 1,
+        "PoliciesQuota": 1500,
+        "Providers": 0,
+        "AccountMFAEnabled": 1,
+        "AccessKeysPerUserQuota": 2,
+        "AssumeRolePolicySizeQuota": 2048,
+        "PolicyVersionsInUseQuota": 10000,
+        "GlobalEndpointTokenVersion": 1,
+        "VersionsPerPolicyQuota": 5,
+        "AttachedPoliciesPerGroupQuota": 10,
+        "PolicySizeQuota": 6144,
+        "Groups": 1,
+        "AccountSigningCertificatesPresent": 0,
+        "UsersQuota": 5000,
+        "ServerCertificatesQuota": 20,
+        "MFADevices": 3,
+        "UserPolicySizeQuota": 2048,
+        "PolicyVersionsInUse": 5,
+        "ServerCertificates": 0,
+        "Roles": 3,
+        "RolesQuota": 1000,
+        "SigningCertificatesPerUserQuota": 2,
+        "MFADevicesInUse": 2,
+        "RolePolicySizeQuota": 10240,
+        "AttachedPoliciesPerRoleQuota": 10,
+        "AccountAccessKeysPresent": 1,
+        "AccountPasswordPresent": 1,
+        "GroupsQuota": 300
+    }
+}
+PS C:\Users\praga\cloud-engineering> aws iam get-account-summary --no-cli-pager
+{
+    "SummaryMap": {
+        "GroupPolicySizeQuota": 5120,
+        "InstanceProfilesQuota": 1000,
+        "Policies": 0,
+        "GroupsPerUserQuota": 10,
+        "InstanceProfiles": 0,
+        "AttachedPoliciesPerUserQuota": 10,
+        "Users": 1,
+        "PoliciesQuota": 1500,
+        "Providers": 0,
+        "AccountMFAEnabled": 1,
+        "AccessKeysPerUserQuota": 2,
+        "AssumeRolePolicySizeQuota": 2048,
+        "PolicyVersionsInUseQuota": 10000,
+        "GlobalEndpointTokenVersion": 1,
+        "VersionsPerPolicyQuota": 5,
+        "AttachedPoliciesPerGroupQuota": 10,
+        "PolicySizeQuota": 6144,
+        "Groups": 1,
+        "AccountSigningCertificatesPresent": 0,
+        "UsersQuota": 5000,
+        "ServerCertificatesQuota": 20,
+        "MFADevices": 3,
+        "UserPolicySizeQuota": 2048,
+        "PolicyVersionsInUse": 5,
+        "ServerCertificates": 0,
+        "Roles": 3,
+        "RolesQuota": 1000,
+        "SigningCertificatesPerUserQuota": 2,
+        "MFADevicesInUse": 2,
+        "RolePolicySizeQuota": 10240,
+        "AttachedPoliciesPerRoleQuota": 10,
+        "AccountAccessKeysPresent": 1,
+        "AccountPasswordPresent": 1,
+        "GroupsQuota": 300
+    }
+    
